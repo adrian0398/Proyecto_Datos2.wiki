@@ -2,7 +2,7 @@ TecFlix es una aplicación para visualizar metadata y trailers de películas o s
 
 La aplicación debe poseer el siguiente aspecto:
 
-https://cdn1.imggmi.com/uploads/2019/9/21/c3b0685fc268468f2acedc046cd3a30f-full.png
+![](https://cdn1.imggmi.com/uploads/2019/9/21/c3b0685fc268468f2acedc046cd3a30f-full.png)
 
 Al tener un dataset extenso la aplicación debe ser escalable evitando la sobrecarga de la memoria. Para ello se debe recurrir a la paginación manteniendo así la página anterior, la actual y la siguiente. La aplicación debe tener un modo de paginación normal y un modo de scroll infinito escalando los elementos al hacer zoom y debe adaptarse al tamaño de la ventana.
 
