@@ -62,7 +62,7 @@ Para crear una expresión regular debes utilizar una sintaxis específica, es de
 
 Esto es muy útil en la obtención del URL del poster y el video ya que el HTML posee una gran cantidad de información que no es de importancia para el proyecto por lo cual se define una serie de patrones para los URL con el fin de que sea un método generalizado que pueda aceptar ligeros cambios en el HTTP. Para usar la regex se definió un punto de inicio y final para el URL que se cumpliera en cada caso y se utilizo la librería regex para obtener los string a partir de esto. Tal como se observó los regex son muy útiles cuando se tiene una gran cantidad de información y el valor a buscar posee un patrón pero es muy específico. Esto sumado a métodos como substring y json permiten generalizar los métodos.
 
-![](/p/pub/Codev/TWikiPresentation2013x03x07/regex-example.png)
+![](https://miro.medium.com/max/760/1*aT08Tmw6s4-t8tS8FXvVkA.png)
 
  
 # Patrón de Diseño Fabrica
