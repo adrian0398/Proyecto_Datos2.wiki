@@ -1,10 +1,10 @@
 ## a. Lista de features e historias de usuario identificados de la especificación.
 
-[Lista de Features e Historias de Usuario](https://docs.google.com/document/d/1D0CzdyW6MktKaQuUtORdR_LTIpj6M40F-m2YqxHJWfo/edit?usp=sharing)
+[Lista de Features e Historias de Usuario](https://drive.google.com/open?id=1aeaatCwKP4q3EHu-BfDgu-EGcGLkBV34P77YMolsAL8)
 
 ## b. Distribución de historias de usuario por criticalidad.
 
-[Distribución por Criticalidad](https://drive.google.com/file/d/1L4_Ar_0l15R-iVBnxmxu5QL_91SaEVBb/view?usp=sharing)
+[Distribución por Criticalidad](https://drive.google.com/open?id=1Fn8L7Nw1dMC13F9VB-ziCEPwrUtdX8yb)
 
 ## c. Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental.
 
