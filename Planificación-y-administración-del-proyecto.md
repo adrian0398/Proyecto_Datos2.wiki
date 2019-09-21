@@ -8,7 +8,7 @@
 
 ## c. Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental.
 
-[Plan de Iteraciones con la Wiki de GitHub](https://github.com/KevinAlanis/Proyecto2_AED1/projects/1)
+[Plan de Iteraciones con la Wiki de GitHub](https://github.com/adrian0398/Proyecto_Datos2/projects/1)
 
 ## d. Descomposición de cada user story en tareas.
 
