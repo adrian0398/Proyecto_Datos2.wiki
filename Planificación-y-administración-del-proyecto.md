@@ -12,8 +12,8 @@
 
 ## d. Descomposición de cada user story en tareas.
 
-[Historias de Usuario en Tareas](https://docs.google.com/document/d/14NJ8283fA94sWuAVVxTNyWIldRYXulxTBV74WuCgqDI/edit?usp=sharing)
+[Historias de Usuario en Tareas](https://drive.google.com/open?id=1HkQKQn6xLINAJugGwahOCO0KcDQf6YNeyDa9yehjW84)
 
 ## e. Asignación de tareas a cada miembro del equipo.
 
-[Asignación de Historias de Usuario por Miembro](https://docs.google.com/document/d/1Qkx39tofJVs_PkSAQ86-aYL_rrtqjnAOFWMEf5xbfZ8/edit?usp=sharing)
+Al ser un proyecto de carácter individual todas las tareas son realizadas por mi parte. 
