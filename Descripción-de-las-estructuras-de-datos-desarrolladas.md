@@ -4,7 +4,7 @@ Las listas enlazadas son estructuras dinámicas lo cual es muy deseado en el pro
 
 Las listas enlazadas permiten almacenar información en posiciones de memoria que no sean contiguas, los nodos poseen dos un campo para el nombre de la película, que es el identificador, el enlace que determina la posición del siguiente elemento y demás atributos de la película. Así el programa almacena en cada nodo la información que es importante de la película.
 
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwii3Jjb0-DkAhVLzlkKHSpHCbQQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.geeksforgeeks.org%2Flinked-list-set-2-inserting-a-node%2F&psig=AOvVaw0s6YKIhhT0wwJ94WonsYQI&ust=1569111958060254)
+![](https://s3-us-west-2.amazonaws.com/ib-assessment-tests/problem_images/singly-ll.png)
 
 Como desventajas la búsqueda es simple por lo que buscar un elemento implica recorrer toda la lista desde el inicio, generando un tiempo de ejecución mayor al ser un algoritmo O(n) lo cual puede ser una forma de búsqueda no tan efectiva si el elemento a buscar no se encuentra en las primeras posiciones de la lista. Al requerir de punteros o referencias se necesita espacio en memoria para el almacenamiento de estas.
 
